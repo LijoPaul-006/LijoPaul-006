@@ -176,7 +176,7 @@ An experimental spatial audio operating system running entirely client-side, pro
 ### 05 · STOP-AND-WAIT ARQ — Protocol Visualizer & C Sockets
 
 <div align="center">
-  <a href="https://lijopaul-006.github.io/computer-networks-/">
+  <a href="https://lijopaul-006.github.io/computer-networks-arq/">
     <img src="assets/project-05.png" alt="Stop-and-Wait ARQ Project Overview" width="100%" />
   </a>
 </div>
@@ -190,7 +190,7 @@ A dual-layer implementation of the classic Stop-and-Wait Automatic Repeat reQues
   - **Stochastic Channel Modeling**: Configurable packet drop rates ($0\%–60\%$), propagation latency, and dynamic timeout windows.
   - **Telemetry**: Real-time packet loss ratios, retransmissions, and channel utilization metrics.
 - **Tech Stack**: `C (C11 / POSIX Sockets)` `JavaScript (ES6)` `HTML5 Canvas` `Networking Theory`
-- **Access**: 🌐 **[Live Simulator](https://lijopaul-006.github.io/computer-networks-/)** &nbsp;|&nbsp; 📦 **[GitHub Repository](https://github.com/LijoPaul-006/computer-networks-arq)**
+- **Access**: 🌐 **[Live Simulator](https://lijopaul-006.github.io/computer-networks-arq/)** &nbsp;|&nbsp; 📦 **[GitHub Repository](https://github.com/LijoPaul-006/computer-networks-arq)**
 
 <br />
 
